@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+:root { --verde:#08783f; --negro:#101613; --blanco:#fff; }
+body.bg-light {font-family:Poppins,"Segoe UI",sans-serif;color:var(--negro);background:var(--blanco)!important}
+.navbar.bg-dark {background:var(--negro)!important;border-bottom:4px solid var(--verde)}
+.navbar .container,.navbar-nav {flex-wrap:wrap}
+.navbar-brand img {width:170px;border-radius:7px}
+.navbar .nav-link,.navbar .navbar-text {color:white}
+.navbar .nav-link:hover {text-decoration:underline;text-underline-offset:6px}
+h1,h2 {font-weight:600;color:var(--verde)}
+.btn-primary,.btn-success {background:var(--verde);border-color:var(--verde)}
+.btn-primary:hover,.btn-success:hover,.btn-outline-secondary:hover {background:var(--negro);border-color:var(--negro)}
+.btn-outline-secondary {color:var(--verde);border-color:var(--verde)}
+.form-control:focus,.form-select:focus {border-color:var(--verde);box-shadow:0 0 0 3px #08783f22}
+.modulo,.acceso {padding:1.5rem;border:1px solid #10161322;border-radius:16px;box-shadow:0 6px 22px #1016130c}
+.modulo i {font-size:1.7rem;color:var(--verde);background:#08783f10;width:54px;text-align:center;line-height:54px;border-radius:14px}
+.modulo h2 {color:var(--negro);margin-top:1rem}
+.modulo p {font-size:.93rem}
+.acceso {max-width:390px;margin:6vh auto}
